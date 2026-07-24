@@ -1,0 +1,75 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>53f7874b-8c63-4f27-8899-c7532ae88e96</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>
+    </StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>house_price_project</Name>
+    <RootNamespace>house_price_project</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="backend\app\main.py" />
+    <Compile Include="backend\app\routes\prediction.py" />
+    <Compile Include="backend\core\config.py" />
+    <Compile Include="backend\schemas\prediction.py" />
+    <Compile Include="backend\services\inference.py" />
+    <Compile Include="backend\services\preprocessing.py" />
+    <Compile Include="tests\House_price.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="backend\" />
+    <Folder Include="backend\app\" />
+    <Folder Include="backend\app\routes\" />
+    <Folder Include="backend\core\" />
+    <Folder Include="backend\.env.example\" />
+    <Folder Include="backend\requirements.txt\" />
+    <Folder Include="backend\services\" />
+    <Folder Include="backend\schemas\" />
+    <Folder Include="frontend\.env\" />
+    <Folder Include="frontend\.env.example\" />
+    <Folder Include="frontend\src\" />
+    <Folder Include="frontend\src\api\" />
+    <Folder Include="frontend\src\components\" />
+    <Folder Include="frontend\public\" />
+    <Folder Include="frontend\src\types\" />
+    <Folder Include="frontend\src\pages\" />
+    <Folder Include="models\" />
+    <Folder Include="frontend\" />
+    <Folder Include="tests\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="frontend\src\api\predictionclient.ts" />
+    <Content Include="frontend\src\predictionForm.tsx" />
+    <Content Include="frontend\src\index.tsx" />
+    <Content Include="frontend\package.json" />
+    <Content Include="frontend\src\pages\HomePage.tsx" />
+    <Content Include="frontend\src\pages\ResulrPage.tsx" />
+    <Content Include="frontend\src\App.tsx" />
+    <Content Include="frontend\public\index.html" />
+    <Content Include="frontend\src\types\prediction.ts" />
+    <Content Include="models\house_price_model.pkl" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>

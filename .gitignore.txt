@@ -1,0 +1,7 @@
+# Python and VS files
+__pycache__/
+*.pyc
+.vs/
+*.suo
+*.pkl
+ X_test.csv
